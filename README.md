@@ -19,9 +19,9 @@ Mahallede taşan bir çöp konteyneri, bozuk sokak aydınlatması veya su kaça�
 
 ## Yapay zekâ destekli içerik denetimi
 
-Bildirim gönderilirken arka planda çalışan Google Gemini modelleri, bildirim metnini ve eklenen fotoğrafları içerik kuralları açısından değerlendiriyor. Bu kontrol, bildirim kaydedilmeden önce sunucu tarafında yapılıyor.
+Bildirim gönderilirken arka planda çalışan yapay zeka modeli, bildirim metnini ve eklenen fotoğrafları içerik kuralları açısından değerlendiriyor. Bu kontrol, bildirim kaydedilmeden önce sunucu tarafında yapılıyor.
 
-## Projede ne yaptım?
+## Projede ne yaptım ?
 
 - Vatandaşın bildirim oluşturduğu ve belediye personelinin bildirimi yönettiği ekranları geliştirdim.
 
