@@ -40,3 +40,12 @@ Bildirim gönderilirken arka planda çalışan yapay zeka modeli, bildirim metni
 | Cloudflare | Web arayüzünün yayını ve belediye ortamındaki servise bağlantı |
 
 **Geliştirici:** Mertcan Özcan
+
+## Basında ve kurum duyurularında
+
+22 Aralık 2026’da Gülüç Belediyesi projeyi duyurdu ve vatandaşlar için bir kullanım rehberi yayımladı.
+
+- **Gülüç Belediyesi** · [Projenin yayına çıkışı ve geliştirme ekibi](https://www.guluc.bel.tr/portal/sorunsuz-cevrem-projesi-yayinda)
+- **Karadeniz Ereğli Meslek Yüksekokulu** · [Yapay Zekâ Destekli Dijital Belediyecilik Uygulaması Hayata Geçti!](https://emyo.beun.edu.tr/haberler/yapay-zek-destekli-dijital-belediyecilik-uygulamasi-hayata-gecti.html)
+- **Ereğli Haber Hayat** · [Gülüç’te mahalle sorunları dijital ortamda bildirilecek](https://haberhayat.net/gulucte-mahalle-sorunlari-dijital-ortamda-bildirilecek/)
+- **Gündem Gazetesi** · [Gülüç Belediyesi’nden dijital belediyecilikte yeni adım!](https://www.gundem67.com.tr/kdz-eregli/guluc-belediyesi-nden-dijital-belediyecilikte-yeni-adim-125609)
