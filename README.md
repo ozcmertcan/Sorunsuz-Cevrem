@@ -15,13 +15,11 @@ Mahallede taşan bir çöp konteyneri, bozuk sokak aydınlatması veya su kaça�
 | ![Konum, sorun türü, açıklama ve fotoğraf alanları](gorseller/bildirim-formu.jpg) | ![Harita, bildirim ayrıntısı ve açık ve çözülen kayıt listeleri](gorseller/belediye-paneli.jpg) |
 | Konumu seçer, sorun türünü belirtir ve bildirimi gönderir. | Bildirimi inceler, açık ve çözülen kayıtları takip eder. |
 
-*Ekran görüntüleri örnek kayıtlarla hazırlanmıştır.*
-
-## Projedeki katkım
+## Projede ne yaptım ?
 
 - Vatandaşın bildirim oluşturduğu ve belediye personelinin bildirimi yönettiği ekranları geliştirdim.
 - Kayıt akışına e-posta kodu ve belediyenin Corvass SMS hizmetiyle telefon doğrulamasını entegre ettim.
-- Uygulamayı Cloudflare üzerinden yayımladım ve Supabase kurulumunu belediyenin kendi ortamında devreye aldım.
+- Uygulamayı Cloudflare üzerinden yayımladım ve Supabase altyapısını kullanarak belediyenin kendi sunucularında veritabanını devreye aldım.
 
 ## Teknik yapı
 
